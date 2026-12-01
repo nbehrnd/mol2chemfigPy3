@@ -40,7 +40,7 @@ classifiers = [
 ]
 
 dependencies = [
-    "epam.indigo==1.46.0",
+    "epam.indigo==1.49.0",
     "colorama==0.4.6; platform_system == 'Windows'",
 ]
 
